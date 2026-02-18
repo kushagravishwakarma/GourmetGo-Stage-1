@@ -1,0 +1,27 @@
+{
+  "name": "igniting-react-app-2",
+  "version": "1.0.0",
+  "description": "igniting my first app",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnshulSharma831/igniting-react-app.git"
+  },
+  "author": "Anshul Sharma",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AnshulSharma831/igniting-react-app/issues"
+  },
+  "homepage": "https://github.com/AnshulSharma831/igniting-react-app#readme",
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  }
+}
